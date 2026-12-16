@@ -1,0 +1,5 @@
+/build-host/
+/build-wiiu/
+/dist/
+.DS_Store
+__pycache__/
