@@ -126,6 +126,10 @@ La version est définie dans `CMakeLists.txt` et dessinée sur les deux images d
 
 ## Licence
 
-Gratuit pour un usage personnel ou tout autre usage non commercial, sous [licence PolyForm Noncommercial 1.0.0](LICENSE.md) (en anglais). Vous pouvez utiliser, modifier et partager l’application tant que ce n’est pas dans un but commercial, en gardant la licence avec chaque copie. Les bibliothèques intégrées à l’application gardent leurs propres licences.
+Copyright © 2026 jbdemonte. Gratuit pour un usage personnel ou tout autre usage non commercial, sous [licence PolyForm Noncommercial 1.0.0](LICENSE.md) (en anglais). Vous pouvez utiliser, modifier et partager l’application tant que ce n’est pas dans un but commercial, en gardant la licence avec chaque copie.
+
+**À utiliser à vos risques et périls.** L’application est fournie telle quelle, sans aucune garantie, et l’auteur n’est responsable d’aucun dommage.
+
+Les bibliothèques intégrées à l’application gardent leurs propres licences, réunies dans [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt) (en anglais).
 
 Projet non officiel, sans lien avec Nintendo. Wii, Wii U et GameCube sont des marques de Nintendo.

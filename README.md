@@ -126,6 +126,10 @@ The version is set in `CMakeLists.txt` and drawn on both launch images, `assets/
 
 ## License
 
-Free for personal and other noncommercial use, under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). You may use, change and share the app as long as it is not for commercial purposes, and you keep the license with every copy. The libraries built into the app keep their own licenses.
+Copyright © 2026 jbdemonte. Free for personal and other noncommercial use, under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). You may use, change and share the app as long as it is not for commercial purposes, and you keep the license with every copy.
+
+**Use it at your own risk.** The app comes as is, without any warranty, and the author is not liable for any damage.
+
+The libraries built into the app keep their own licenses, listed in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
 This is an unofficial project, not affiliated with Nintendo. Wii, Wii U and GameCube are trademarks of Nintendo.
